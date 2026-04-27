@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Ethiopian Calender To-DO App</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <header id="heading">
+        <h1>የኢትዮጵያ የቀን መቁጠርያ ትዕዛዝ መተግበሪያ</h1>
+        <h2>Ethiopian Calender To-DO App</h2>
+
+    </header>
+    <section id="mainsection">
+        <section id="section1">
+            <div class="tableheader">
+                <button id="button1" class="navigation-button left-arrow">&lt; </button>
+                <div id="table-title"> 2018</div>
+                <button id="button2" class="navigation-button right-arrow">&gt; </button>
+            </div>
+
+
+
+            <table>
+                <tr id="days">
+                    <th> እሁድ</th>
+                    <th> ሰኞ</th>
+                    <th>ማክሰኞ</th>
+                    <th>ሮብ</th>
+                    <th>ሃሙስ</th>
+                    <th>አርብ</th>
+                    <th>ቅዳሜ</th>
+
+                </tr>
+                <!-- <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td bgcolor="blue">4</td>
+                </tr> -->
+
+                <tbody id="calendar-body">
+
+
+                </tbody>
+                <!-- <tr>
+    <td>5</td>
+    <td>6</td>
+    <td>7</td>
+    <td>8</td>
+    <td>9</td>
+    <td>10</td>
+    <td>11</td>
+        
+ git add . file name  -->
+                <!-- git commit -m "description" -->
+                <!-- git push orign  brachname -->
+                <!-- </tr>
+                <tr>
+                    <td>12</td>
+                    <td>13</td>
+                    <td>14</td>
+                    <td>15</td>
+                    <td>16</td>
+                    <td>17</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>20</td>
+                    <td>21</td>
+                    <td>22</td>
+                    <td>23</td>
+                    <td>24</td>
+                    <td>25</td>
+                </tr> -->
+
+            </table>
+        </section>
+        <section id="rightsection">
+            <h1 id="h1">የተመረጠው ቀን፡ ታህሳስ 4,2018</h1>
+            <input class="input" id="search-input" type="text" placeholder="search tasks...">
+            <button id="search">search</button> <br>
+
+            <!-- Task Creation Form -->
+            <div class="task-form">
+                <h3>Add New Task</h3>
+                <input class="input" id="task-input" type="text" placeholder="አዲስ ትዕዛዝ ያክሉ...">
+                <div class="time-inputs">
+                    <label for="start-time">Start Time:</label>
+                    <input type="time" id="start-time" class="input">
+                    <label for="end-time">End Time:</label>
+                    <input type="time" id="end-time" class="input">
+                </div>
+                <button id="enter">አስገባ</button>
+            </div>
+
+            <ul id="task-list"></ul>
+        </section>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

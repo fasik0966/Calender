@@ -1,0 +1,342 @@
+#heading {
+    color: white;
+    background-color: rgb(105, 105, 160);
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 30px;
+
+}
+
+body {
+    background-color: rgb(193, 200, 206);
+}
+
+.tableheader {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 29px;
+    width: 1030px;
+    color: white;
+
+
+}
+
+#section1 {
+    border-radius: 10px;
+    background-color: rgb(78, 92, 94);
+    width: 1030px;
+}
+
+#button1 {
+    border-radius: 10px;
+    background-color: rgb(105, 105, 160);
+    width: 70px;
+    color: white;
+
+
+}
+
+#button2 {
+    border-radius: 10px;
+    background-color: rgb(105, 105, 160);
+    width: 70px;
+    margin-right: 20px;
+    color: white;
+}
+
+.tableheader {
+    font-size: 50px;
+}
+
+th {
+    background-color: rgb(105, 105, 160);
+}
+
+table,
+tr,
+td,
+th {
+    border-radius: 5px;
+    border: 1px solid black;
+    border-radius: 2px solid;
+    justify-content: space-between;
+    width: 1030px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+td.calendar-day {
+    position: relative;
+    height: 90px;
+    vertical-align: top;
+    background-color: #f5f5f5;
+}
+
+td.calendar-day.selected {
+   background-color: white;   /* light red background (optional) */
+    border: 5px solid rgb(25, 239, 117);      /* REQUIRED: 10px red border */
+    box-sizing: border-box; 
+}
+
+.calendar-day-number {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    font-weight: bold;
+}
+
+.calendar-day-tasks {
+    margin-top: 25px;
+    font-size: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+table {
+    border: none;
+    padding-right: 10px;
+    padding-left: 10px;
+    
+}
+
+#mainsection {
+    display: flex;
+    margin-top: 20px;
+   justify-content: space-between;
+}
+
+#h1 {
+    margin-left: 20px;
+    color: white;
+}
+
+#search {
+    border-radius: 10px;
+    background-color: rgb(105, 105, 160);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.input {
+    margin-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+}
+
+#enter {
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color: rgb(105, 105, 160);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+#rightsection {
+    border-radius: 20px;
+    background-color: white;
+    margin-left: 20px;
+    width: 900px;
+}
+
+#days {
+    color: white;
+}
+
+#rightsection {
+    background-color: rgb(78, 92, 94);
+
+}
+
+/* Task Form Styles */
+.task-form {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #e8e8e8;
+    border-radius: 5px;
+}
+
+.task-form h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.time-inputs {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.time-inputs label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.time-inputs input {
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+/* Task List Styles */
+#task-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+#task-list .task-item {
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#task-list .task-item.completed {
+    background-color: #e8f5e9;
+    opacity: 0.8;
+}
+
+#task-list .task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #666;
+}
+
+#task-list .task-text {
+    flex: 1;
+    margin-right: 10px;
+}
+
+#task-list .task-info {
+    flex: 1;
+    margin-right: 10px;
+}
+
+#task-list .task-time {
+    font-size: 0.8em;
+    color: #666;
+    margin-top: 5px;
+}
+
+#task-list .task-reason {
+    font-size: 0.8em;
+    color: #e74c3c;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+#task-list .task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+#task-list .complete-btn,
+#task-list .delete-btn,
+#task-list .edit-btn,
+#task-list .not-complete-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+#task-list .edit-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+#task-list .edit-btn:hover {
+    background-color: #0b7dda;
+}
+
+#task-list .complete-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#task-list .not-complete-btn {
+    background-color: #FF9800;
+    color: white;
+}
+
+#task-list .not-complete-btn:hover {
+    background-color: #e68a00;
+}
+
+#task-list .complete-btn:hover {
+    background-color: #45a049;
+}
+
+#task-list .delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+#task-list .delete-btn:hover {
+    background-color: #da190b;
+}
+
+#task-list .no-tasks {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    #mainsection {
+        flex-direction: column;
+    }
+    .tableheader{
+        width: 100%;
+    }
+
+    #section1,
+    #rightsection {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    table,
+    tr,
+    td,
+    th {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .time-inputs {
+        flex-direction: column;
+    }
+
+    #task-list .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #task-list .task-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+    table {
+    width: 100%;
+    table-layout: fixed;   /* VERY IMPORTANT */
+}
+
+}
